@@ -19,7 +19,7 @@ logging.basicConfig(level=logging.INFO)
 # ==================== SOZLAMA (SETTINGS) ====================
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8873432184:AAEenJiIc0QJxzG7C__ZwC4Pv1ymrCFtj3s")
 PRIVATE_CHANNEL_ID = -1004324882879
-CHANNELS_SECTION_LINK = "https://t.me/+j2RWAdcz2FwwMGVi"
+CHANNELS_SECTION_LINK = "https://t.me/+qYyVI9RBAxk3ZTRh"
 REQUIRED_REFERRALS = 10
 SUB_DAYS = 10
 ADMIN_USERNAME = "zyroxcv"
